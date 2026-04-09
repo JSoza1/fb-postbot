@@ -1,0 +1,26 @@
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos sensibles (¡MUY IMPORTANTE!)
+cookies*.json
+*state*.json
+sesion*.json
+grupos.json
+
+# Logs y bases de datos locales
+*.log
+
+# Imágenes de prueba subidas por el usuario
+images/*
+!images/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
